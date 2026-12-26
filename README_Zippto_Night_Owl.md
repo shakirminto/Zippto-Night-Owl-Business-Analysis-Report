@@ -7,6 +7,8 @@ Night Owl**, a midnight grocery delivery service.
 > **Project period:** 28 September 2026 -- 22 November 2026\
 > **Operating window:** 12:00 AM--4:00 AM (IST)\
 > **Cities:** Bengaluru, Mumbai, Gurugram, and Hyderabad
+>
+> **Note - My PowerBI Live Dashboard link is not working. I have uploaded my dashboard to my github. Please look the dashboard from there. Please Accept my project. My Power-BI Service is not publishing to web unable to get link for sharing.**
 
 ------------------------------------------------------------------------
 
