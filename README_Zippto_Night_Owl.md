@@ -322,7 +322,7 @@ activity are supported by sustainable contribution economics.
 
 ## Author
 
-**Add your name here**
+**Mohd Shakir**
 
 **Skills demonstrated:** SQL, MySQL, Power BI, DAX, Data Cleaning, Data
 Modelling, KPI Development, Unit Economics, A/B Testing, Experiment
